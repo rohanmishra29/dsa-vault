@@ -141,3 +141,23 @@ body{font-family:'IBM Plex Sans',sans-serif;font-size:14px;line-height:1.5;-webk
 @keyframes tin{from{opacity:0;transform:translateX(-50%) translateY(10px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
 .toast.out{animation:tout .22s ease both}
 @keyframes tout{from{opacity:1;transform:translateX(-50%) translateY(0)}to{opacity:0;transform:translateX(-50%) translateY(10px)}}
+
+.mint-skill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 16px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #8B5CF6, #6D28D9);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.15s;
+}
+.mint-skill-btn:hover {
+  box-shadow: 0 0 16px #8B5CF650;
+  transform: translateY(-1px);
+}

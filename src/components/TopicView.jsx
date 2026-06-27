@@ -1,5 +1,5 @@
 import { TOPICS } from '../data/topics'
-import { topicStats, solvedToday, COLOR_MAP } from '../utils'
+import { topicStats, solvedToday, computeStreak, COLOR_MAP } from '../utils'
 import PartSection from './PartSection'
 
 const GOAL = 5
@@ -65,6 +65,17 @@ export default function TopicView({ topic, statuses, onCycle, solveLog, search }
           <div className="pbar"><div className="pbar-f" style={{ width: `${topicPct}%`, background: c.bar }} /></div>
           <span className="pbar-p">{topicPct}%</span>
         </div>
+        {solved >= 5 && (
+          <a
+          
+            href={`https://proof-of-skill-app.vercel.app/?topic=${encodeURIComponent(topic.label)}&streak=${computeStreak(solveLog)}&solved=${solved}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mint-skill-btn"
+          >
+            🏆 Mint Proof of Skill
+          </a>
+        )}
       </div>
 
       <div className="topbar">
